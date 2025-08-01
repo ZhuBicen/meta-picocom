@@ -8,8 +8,8 @@ inherit cmake pkgconfig
 
 SRC_URI = "git://github.com/CESNET/libyang.git;protocol=https;branch=devel"
 
-PV = "2.0.231+git${SRCPV}"
-SRCREV = "0c609c35080f523c9696db48976de8257d174102"
+PV = "2.1.80+git${SRCPV}"
+SRCREV = "ea94c8b9f513f8a6ddc6ce1540fa41eaf4c8922a"
 
 S = "${WORKDIR}/git"
 
